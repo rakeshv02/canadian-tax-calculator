@@ -54,10 +54,29 @@ input[type="number"],select,button{min-height:44px;box-sizing:border-box}
 </style>
 <link rel="dns-prefetch" href="//unpkg.com">
 
+<style id="tabutility-manual-ad-style">
+  .tabutility-manual-ad{box-sizing:border-box;position:static;width:calc(100% - 32px);max-width:860px;min-height:300px;margin:32px auto;padding:12px 0 16px;border-top:1px solid #94a3b844;border-bottom:1px solid #94a3b844;text-align:center;clear:both}
+  .tabutility-manual-ad-label{display:block;margin:0 0 12px;font:12px/1.5 system-ui,sans-serif;letter-spacing:.04em;opacity:.75}
+</style>
 </head>
 <body>
   <nav class="site-nav"><span class="nav-brand">⚡ Tabutility</span><a href="https://tabutility.com">← All Tools</a></nav>
   <div id="root"></div>
+<!-- TABUTILITY MANUAL AD START -->
+<aside id="tabutility-manual-ad" class="tabutility-manual-ad" aria-label="Advertisement">
+  <span class="tabutility-manual-ad-label">Advertisement</span>
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="ca-pub-7039091592734005"
+       data-ad-slot="1870807131"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+</aside>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<!-- TABUTILITY MANUAL AD END -->
+
   <script type="text/babel">
     //<![CDATA[
     const { useState } = React;
@@ -369,27 +388,7 @@ input[type="number"],select,button{min-height:44px;box-sizing:border-box}
     </div>
   </div>
 </div>
-<script>
-(function(){
-  var ins=document.querySelectorAll('.adsbygoogle:not([data-lazy-done])');
-  var belowFold=Array.from(ins).slice(1);
-  if(!belowFold.length)return;
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(entries,obs){
-      entries.forEach(function(e){
-        if(e.isIntersecting){
-          (adsbygoogle=window.adsbygoogle||[]).push({});
-          e.target.setAttribute('data-lazy-done','1');
-          obs.unobserve(e.target);
-        }
-      });
-    },{rootMargin:'200px'});
-    belowFold.forEach(function(el){io.observe(el);});
-  } else {
-    belowFold.forEach(function(){(adsbygoogle=window.adsbygoogle||[]).push({});});
-  }
-})();
-</script>
+
 <footer style="background:#1a1a2e;margin-top:48px;padding:28px 24px;text-align:center;font-family:'Segoe UI',system-ui,Arial,sans-serif;font-size:13px;color:#94a3b8;line-height:1.8">
 <div style="font-weight:700;color:#fff;font-size:15px">⚡ Tabutility</div>
 <div>Free, browser-based tools. No sign-up. Advertising and analytics are explained in our privacy policy.</div>
